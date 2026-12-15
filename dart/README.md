@@ -13,7 +13,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  apiverve_articleideas: ^1.2.7
+  apiverve_articleideas: ^1.2.8
 ```
 
 Then run:
